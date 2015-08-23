@@ -194,7 +194,7 @@ void methodWithManyParameters (String text, int firstNumber, String anotherStrin
 {
 ```
 
-### Test:
+### 6. Test:
 
 The name of the test classes must have the name of the tested class followed by "Test"
 
