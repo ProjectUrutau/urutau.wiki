@@ -194,7 +194,7 @@ void methodWithManyParameters (String text, int firstNumber, String anotherStrin
 {
 ```
 
-### 6. Test:
+### 6. Test
 
 The name of the test classes must have the name of the tested class followed by "Test"
 
@@ -212,4 +212,19 @@ public void testShouldSaveBrandFromDatabase() throws SQLException, ClassNotFound
         assertEquals(3, Brand.getAll().size());
         brand3.delete();
     }
+```
+
+### 7. Exception handling
+When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
+
+When you finish the 'try', must start in the same line with the 'catch' with a space of the end of one and the beginning of the other. 
+
+```java
+try {
+	return this.test;
+} catch(NullPointerException nullPointerException) {
+	throw new NullPointerException("Test Failed");
+} catch(RuntimeException runtimeException) {
+	throw new RuntimeException("Improvement Necessary");
+}
 ```
