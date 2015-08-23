@@ -193,3 +193,23 @@ void methodWithManyParameters (String text, int firstNumber, String anotherStrin
                               int age, int social_number){
 {
 ```
+
+### Test:
+
+The name of the test classes must have the name of the tested class followed by "Test"
+
+```java
+BrandTest.java
+```
+
+The name of the methods must tell w
+
+```java
+public void testShouldSaveBrandFromDatabase() throws SQLException, ClassNotFoundException, NotNullableException {
+        assertEquals(2, Brand.getAll().size());
+        Brand brand3 = new Brand("CHEVROLET");
+        brand3.save();
+        assertEquals(3, Brand.getAll().size());
+        brand3.delete();
+    }
+```
