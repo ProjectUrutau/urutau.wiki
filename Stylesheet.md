@@ -1,9 +1,8 @@
 # Stylesheet
 
 ```
-public void test(){
-
-}
+def function:
+   print("Hello World")
 ```
 
 Hello world
