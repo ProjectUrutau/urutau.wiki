@@ -202,7 +202,7 @@ The name of the test classes must have the name of the tested class followed by 
 BrandTest.java
 ```
 
-The name of the methods must tell w
+The name of the methods must sugest the funcionality witch is being testes
 
 ```java
 public void testShouldSaveBrandFromDatabase() throws SQLException, ClassNotFoundException, NotNullableException {
