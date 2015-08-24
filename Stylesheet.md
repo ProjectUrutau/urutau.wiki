@@ -48,7 +48,7 @@ private void secondIncorrectMethod(int firstParameter, int secondParameter, int 
 }
 ```
 
-### Attributes
+### 4. Attributes
 The attributes must follow this formatting standard:
 * Only one declaration in each line.
 * The names must follow the standard _lowerCamelCase_.
@@ -63,7 +63,7 @@ public class StyleSheet {
 }
 ```
 
-### 4. Comments
+### 5. Comments
 Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
@@ -147,9 +147,9 @@ public class CorrectComment {
 }
 ```
 
-### 5. Keys & Indent:
+### 6. Keys & Indent:
 
- * **General Rules**
+ #### 6.1 General Rules
 All keys must be in the same line of command.
 The value of a tab must be equivalent to 4 spaces.
 
@@ -162,12 +162,12 @@ for() {
 }
 ```
 
- * **Blank Lines**   
+ #### 6.2 Blank Lines   
 The variable declarations and methods must be separated each by a blank line.
 Between the sentences package & import, must have a blank line.
 Between imports from different API's there must be a blank line.
 
- * **Blank Spaces**
+ #### 6.3 Blank Spaces
 Each attribution, with the operator '=' must be followed with an unitary space before & after.
 In the use of a comma, there must be an empty space after.
 There must be space between the closing of parenthesis and method keys.
@@ -181,7 +181,7 @@ for(i = 1; i <= 12; i++) {
 }
 ```
 
- * **Line Breakers** 
+ #### 6.4 Line Breakers 
 Instructions that break the line must be aligned with the operator '+' in the next line.
 In parameters, the line breaker (if necessary) must be after a comma.
 
@@ -194,7 +194,37 @@ void methodWithManyParameters (String text, int firstNumber, String anotherStrin
 {
 ```
 
-### 6. Test
+#### 6.5 Annotations
+
+Annotations should be write in previous line, see samples:
+
+```java
+// Correct way
+@Inject
+private User user;
+...
+
+// Wrong way
+@Inject private User user;
+```
+It should be used in any kind of annotation and any place.
+
+### 7. Exception handling
+When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
+
+When you finish the 'try', must start in the same line with the 'catch' with a space of the end of one and the beginning of the other. 
+
+```java
+try {
+	return this.test;
+} catch(NullPointerException nullPointerException) {
+	throw new NullPointerException("Test Failed");
+} catch(RuntimeException runtimeException) {
+	throw new RuntimeException("Improvement Necessary");
+}
+```
+
+### 8. Test
 
 The name of the test classes must have the name of the tested class followed by "Test"
 
@@ -212,19 +242,4 @@ public void testShouldSaveBrandFromDatabase() throws SQLException, ClassNotFound
         assertEquals(3, Brand.getAll().size());
         brand3.delete();
     }
-```
-
-### 7. Exception handling
-When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
-
-When you finish the 'try', must start in the same line with the 'catch' with a space of the end of one and the beginning of the other. 
-
-```java
-try {
-	return this.test;
-} catch(NullPointerException nullPointerException) {
-	throw new NullPointerException("Test Failed");
-} catch(RuntimeException runtimeException) {
-	throw new RuntimeException("Improvement Necessary");
-}
 ```
