@@ -212,6 +212,7 @@ private User user;
 @Inject private User user;
 ```
 It should be used in any kind of annotation and any place.
+
 ```java
 @TableGenerator(name = "ARTIFACT_GEN", table = "ID_GEN", pkColumnName = "GEN_NAME", valueColumnName = "GEN_VAL")
 	@Id
@@ -220,9 +221,9 @@ It should be used in any kind of annotation and any place.
 	
 	@OneToOne(fetch = FetchType.LAZY, orphanRemoval=true, optional=false)
 	private User author;
-...
 
 If an attribute have biggest annotations, you're need apply breaklines between two attributes.
+```
 
 ### 7. Exception handling
 When using resources for exception handling for the methods or logic & arithmetic expressions, these rules apply.
