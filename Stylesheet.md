@@ -213,16 +213,16 @@ private User user;
 ```
 It should be used in any kind of annotation and any place.
 
+If an attribute have biggest annotations, you're need apply breaklines between two attributes. See:
+
 ```java
 @TableGenerator(name = "ARTIFACT_GEN", table = "ID_GEN", pkColumnName = "GEN_NAME", valueColumnName = "GEN_VAL")
 	@Id
 	@GeneratedValue(generator = "ARTIFACT_GEN", strategy = GenerationType.TABLE)
-	private long id;
+	private Long id;
 	
 	@OneToOne(fetch = FetchType.LAZY, orphanRemoval=true, optional=false)
 	private User author;
-
-If an attribute have biggest annotations, you're need apply breaklines between two attributes.
 ```
 
 ### 7. Exception handling
