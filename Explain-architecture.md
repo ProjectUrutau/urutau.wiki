@@ -1,0 +1,1 @@
+Urutau is a java web application, developed with the MVC framework Vraptor.
