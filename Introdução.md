@@ -1,0 +1,1 @@
+<p>Urutau é uma ferramenta de gerência de requisitos, com a proposta de atender diversas formas de documentação em uma interface amigável e simples com fácil implantação.</p>
