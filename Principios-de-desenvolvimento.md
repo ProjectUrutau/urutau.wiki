@@ -1,3 +1,3 @@
-<h2>Prioridades</h2>
+##Prioridades
 
-<h2>ISO 9126</h2>
+##ISO 9126
