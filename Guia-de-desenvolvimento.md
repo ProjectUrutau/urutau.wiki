@@ -42,11 +42,11 @@ Agora basta importar o projeto via Maven, ele irá baixar as dependências e mon
 
 No eclipse:
 
-_Import>Existing Maven Projects_
+> _Import>Existing Maven Projects_
 
 Via terminal:
 
-TODO
+> TODO
 
 Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](https://localhost:8080/Urutau)
 
