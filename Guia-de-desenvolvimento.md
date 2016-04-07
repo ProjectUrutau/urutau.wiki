@@ -48,5 +48,5 @@ Via terminal:
 
 TODO
 
-Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](localhost:8080/Urutau)
+Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](https://localhost:8080/Urutau)
 
