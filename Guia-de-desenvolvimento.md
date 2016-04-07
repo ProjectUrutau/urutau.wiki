@@ -1,0 +1,48 @@
+# Configurando localmente
+
+Para criação do ambiente, você vai precisar:
+
+* JDK 1.7+
+* Tomcat 7.x
+* Postgresql 9.x
+* Apache Maven
+
+>_**x** qualquer subversão_
+
+>_**+** ou outras versões superiores_
+
+Alguns dos seguintes passos serão realizados na IDE [Eclipse](https://www.eclipse.org/downloads/), entretanto o Urutau independe de IDE.
+
+## Configurando o banco
+
+O Entity provider do Hibernate está configurado com as seguintes propriedades:
+
+```xml
+<property name="hibernate.connection.username" value="urutau" />
+<property name="hibernate.connection.password" value="urutau" />
+<property name="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/urutau" />
+```
+
+Portanto é necessário criar um banco 'urutau', cujo usuário e senha de acesso sejam 'urutau'. 
+> Esses valores podem ser alterados em _src/main/resources/META-INF/persistence.xml_
+
+Para criar esse banco com usuário e senha no postgresql é necessário rodar os seguintes comandos no terminal interativo:
+
+> Se você não sabe entrar no terminal interativo: [Link](http://www.postgresql.org/docs/9.2/static/app-psql.html)
+
+```SQL
+CREATE DATABASE urutau;
+CREATE user urutau WITH password 'urutau';
+GRANT ALL PRIVILEGES ON DATABASE urutau to urutau;
+```
+
+## Importando o projeto e configurando as dependências
+
+Agora basta importar o projeto via maven, no eclipse fica em:
+
+_Import>Existing Maven Projects_
+
+Agora basta colocar no container, nosso caso Tomcat, dar start nele e pronto! O link para acesso será:
+
+[localhost:8080/Urutau](localhost:8080/Urutau)
+
