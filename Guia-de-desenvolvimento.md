@@ -38,11 +38,15 @@ GRANT ALL PRIVILEGES ON DATABASE urutau to urutau;
 
 ## Importando o projeto e configurando as dependências
 
-Agora basta importar o projeto via maven, no eclipse fica em:
+Agora basta importar o projeto via Maven, ele irá baixar as dependências e montar a estrutura básica no projeto. 
+
+No eclipse:
 
 _Import>Existing Maven Projects_
 
-Agora basta colocar no container, nosso caso Tomcat, dar start nele e pronto! O link para acesso será:
+Via terminal:
 
-[localhost:8080/Urutau](localhost:8080/Urutau)
+TODO
+
+Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](localhost:8080/Urutau)
 
