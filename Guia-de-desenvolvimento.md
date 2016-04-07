@@ -1,4 +1,4 @@
-# Configurando localmente
+## Configurando localmente
 
 Para criação do ambiente, você vai precisar:
 
