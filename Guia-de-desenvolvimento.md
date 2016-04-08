@@ -15,7 +15,7 @@ Alguns dos seguintes passos serão realizados na IDE [Eclipse](https://www.eclip
 
 ## Configurando o banco
 
-O Entity provider do Hibernate está configurado com as seguintes propriedades:
+O Hibernate está configurado com as seguintes propriedades:
 
 ```xml
 <property name="hibernate.connection.username" value="urutau" />
