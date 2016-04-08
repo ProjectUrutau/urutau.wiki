@@ -15,7 +15,7 @@ Alguns dos seguintes passos serão realizados na IDE [Eclipse](https://www.eclip
 
 ## Configurando o banco
 
-O Hibernate está configurado com as seguintes propriedades:
+O [Hibernate](https://docs.jboss.org/hibernate/entitymanager/3.5/reference/en/html/configuration.html) está configurado com as seguintes propriedades:
 
 ```xml
 <property name="hibernate.connection.username" value="urutau" />
@@ -23,7 +23,7 @@ O Hibernate está configurado com as seguintes propriedades:
 <property name="hibernate.connection.url" value="jdbc:postgresql://localhost:5432/urutau" />
 ```
 
-Portanto é necessário criar um banco 'urutau', cujo usuário e senha de acesso sejam 'urutau'. 
+Portanto, por padrão, é necessário criar um banco 'urutau', cujo usuário e senha de acesso sejam 'urutau'. 
 > Esses valores podem ser alterados em _src/main/resources/META-INF/persistence.xml_
 
 Para criar esse banco com usuário e senha no postgresql é necessário rodar os seguintes comandos no terminal interativo:
@@ -42,11 +42,10 @@ Agora basta importar o projeto via Maven, ele irá baixar as dependências e mon
 
 No eclipse:
 
-> _Import>Existing Maven Projects_
+> _File>Import>Existing Maven Projects_
 
 Via terminal:
 
 > TODO
 
 Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](https://localhost:8080/Urutau)
-
