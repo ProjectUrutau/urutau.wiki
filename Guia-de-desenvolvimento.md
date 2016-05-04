@@ -28,7 +28,10 @@ Portanto, por padrão, é necessário criar um banco 'urutau', cujo usuário e s
 
 Para criar esse banco com usuário e senha no postgresql é necessário rodar os seguintes comandos no terminal interativo:
 
-> Se você não sabe entrar no terminal interativo: [Link](http://www.postgresql.org/docs/9.2/static/app-psql.html)
+> Se você não sabe entrar no terminal interativo, use
+> ```shell sudo su - postgres```
+> seguido de 
+> ```shell psql```
 
 ```SQL
 CREATE DATABASE urutau;
