@@ -9,3 +9,5 @@ https://docs.jboss.org/weld/reference/latest/en-US/html/events.html
 https://rmannibucau.wordpress.com/2015/03/10/cdi-and-startup/
 
 http://tomee.apache.org/jpa-concepts.html
+
+http://webpro.github.io/programming-principles/#minimise-coupling
