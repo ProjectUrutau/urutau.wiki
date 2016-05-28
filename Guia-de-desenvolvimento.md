@@ -5,6 +5,7 @@ Para criação do ambiente, você vai precisar:
 * JDK 1.7+
 * Tomcat 7.x
 * Postgresql 9.x
+* Postgresql Client 9x
 * Apache Maven
 
 >_**x** qualquer subversão_
@@ -28,10 +29,7 @@ Portanto, por padrão, é necessário criar um banco 'urutau', cujo usuário e s
 
 Para criar esse banco com usuário e senha no postgresql é necessário rodar os seguintes comandos no terminal interativo:
 
-> Se você não sabe entrar no terminal interativo, use
-> ```shell sudo su - postgres```
-> seguido de 
-> ```shell psql```
+> Se você não sabe entrar no terminal interativo, use ```sudo su - postgres``` seguido de ```psql```
 
 ```SQL
 CREATE DATABASE urutau;
@@ -52,3 +50,8 @@ Via terminal:
 > TODO
 
 Agora basta colocar o projeto no container, nosso caso Tomcat, dar start nele e pronto! O Urutau estará disponível no seu [localhost](https://localhost:8080/Urutau)
+
+
+Referências
+
+1. [Instalação do postgresql](https://wiki.debian.org/PostgreSql#Installation)
