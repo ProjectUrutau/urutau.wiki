@@ -12,6 +12,8 @@ Para criação do ambiente, você vai precisar:
 
 >_**+** ou outras versões superiores_
 
+> Para mais informações sobre essas instalações, veja os links de referência no final dessa página.
+
 Alguns dos seguintes passos serão realizados na IDE [Eclipse](https://www.eclipse.org/downloads/), entretanto o Urutau independe de IDE.
 
 ## Configurando o banco
