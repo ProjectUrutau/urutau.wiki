@@ -11,3 +11,5 @@ https://rmannibucau.wordpress.com/2015/03/10/cdi-and-startup/
 http://tomee.apache.org/jpa-concepts.html
 
 http://webpro.github.io/programming-principles/#minimise-coupling
+
+http://webpro.github.io/programming-principles/
