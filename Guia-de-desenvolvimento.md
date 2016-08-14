@@ -2,7 +2,7 @@
 
 Para criação do ambiente, você vai precisar:
 
-* JDK 1.7+
+* JDK 1.7
 * Tomcat 7.x
 * Postgresql 9.x
 * Postgresql Client 9x
