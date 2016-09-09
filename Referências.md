@@ -13,3 +13,5 @@ http://tomee.apache.org/jpa-concepts.html
 http://webpro.github.io/programming-principles/#minimise-coupling
 
 http://webpro.github.io/programming-principles/
+
+https://en.wikipedia.org/wiki/Command_pattern
