@@ -13,19 +13,17 @@ The name of the classes must begin with capital letter in the singular, and must
 * The name must not have any characters other than the letter of the alphabet.
 
 The functional order of the components of the class are:
-* Constants
+
 * Attributes of the class
+* Constants
 * Attributes of the instance
 * Constructors
-* Main methods
-* Helper methods
+* Public methods
+    - business logic
+    - view methods
+* Private methods
 
-Example of code:
-```java
-public class StyleSheet {
-    /* Class code. */ 
-}
-```
+One good class to demonstrate it is the [UserController](https://github.com/ProjectUrutau/Urutau/blob/submaster/src/main/java/com/modesteam/urutau/controller/UserController.java)
 
 ### 3. Methods
 All methods will have their initial & final parameters without a space between the opening and closing of their parenthesis. Each aditional parameter will have a comma at the end of the following and a ' '(space) for the beginning of the new parameter.
