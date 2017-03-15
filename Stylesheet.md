@@ -1,5 +1,3 @@
-#Urutau Stylesheet
-
 ### 1. Name of the File
 All the project file's content must be named in English. The name of the files in Java must have the same name of the Class. Java establishes an order that must be used in the file: 
 * Package
