@@ -64,7 +64,7 @@ Comments must be the second type of information that is being declared.
 
 The comments must be initialized first with capital letter. At their end, it must be add a '.' (dot) to indicate it's end.
 
-To document a method or a class outside then, you must use '/**'. Inside you could use '/' or if your comment needs more than 2 lines, use '/*'. To Attributes just use '*/'. Some cases:
+To document a method or a class outside then, you must use '/**'. If technical comments exceed one line they must be changed from '//' to /* & */. To Attributes just use '/*'. Some cases:
 
 ```java
 /**
@@ -94,74 +94,6 @@ public class UserController {
     /* It should be a simple description about artifact */
     @Size(min = 5, max = 255, message = "{artifact.description.size}")
     private String description;
-```
-
-For comments of a variable, must use // for single declaration to short comments, and for a long comment write block commentary(/*  */).
-
-Example:
-```java
-/**
-* Class responsible for showing style of code
-*/
-public class CorrectComments {
-    /* Comment used to explain an atributte and your context.
-    *  It's foo, bar, fooobar
-    */
-    private String sampleAttribute;
-    private String shortSample; // Short declaration commentary
-}
-```
-
-```java
-/**
-* Class responsible for showing style of code
-*/
-public class IncorrectComments {
-    /* Hello world */
-    private String sampleAttribute;
-    private String shortSample; // Short declaration commentary to say user what they do to this makes sense
-}
-```
-And for simple technical annotations, or to elucidate a certain part of the code, must use '//' above.
-
-Example:
-```java
-/**
-* Class responsable for show style of code
-*/
-public class StyleSheet {
-    ...
-    private void getProfit() throws Exception {
-        if(this.profit > 0) {
-            return profit;
-        } else {
-            // Exception throw to values less than 0
-            throw new Exception("Invalid profit");
-        }
-    }
-}
-```
-If technical comments exceed one line they must be changed from '//' to /* & */.
-
-```java
-/**
-* Class responsable for show style of code
-*/
-public class CorrectComment {
-    ...
-    private void getProfit() throws Exception {
-        /*
-         * This may initiate with an profit bigger than
-         * zero for enterprise survive. 
-         */
-        if(this.profit > 0) {
-            return profit;
-        } else {
-            // Exception throw to values less than 0
-            throw new Exception("Invalid profit");
-        }
-    }
-}
 ```
 
 ### 6. Keys & Indent:
