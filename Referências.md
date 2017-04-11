@@ -1,5 +1,7 @@
 # Abaixo o link dos artigos serão utilizados na wiki
 
+http://blog.caelum.com.br/arquitetura-de-microservicos-ou-monolitica/
+
 http://blog.caelum.com.br/diminua-suas-dependencias-com-os-eventos-do-cdi/
 
 http://www.vraptor.org/pt/docs/componentes/
